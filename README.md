@@ -1,12 +1,32 @@
-# React + Vite
+# Mina Magdy | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+موقع بورتفوليو شخصي بيعرض مهاراتي ومشاريعي وطرق التواصل معايا.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://minamagdi1230.github.io/Protofile/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Preview
+![Portfolio Screenshot](./screenshot.png)
 
-## Expanding the ESLint configuration
+## ✨ Features
+- تصميم Responsive على الموبايل والتابلت والديسكتوب
+- قسم About Me
+- قسم Skills
+- قسم Projects مع روابط GitHub و Live Demo
+- فورم أو روابط للتواصل (Contact)
+- (أضف أي ميزة تانية: Dark mode, animations, ...)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Built With
+- React / HTML / CSS / JavaScript   ← اكتب اللي استخدمته فعلاً
+- (Tailwind / Bootstrap / Framer Motion ... إلخ)
+- GitHub Pages للـ Deployment
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/minamagdi1230/Protofile.git
+cd Protofile
+npm install
+npm start
+```
+
+## 📁 Project Structure
