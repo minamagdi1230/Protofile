@@ -1,32 +1,37 @@
 # Mina Magdy | Portfolio
 
-موقع بورتفوليو شخصي بيعرض مهاراتي ومشاريعي وطرق التواصل معايا.
+A personal portfolio website showcasing my skills, projects, and experience as a web developer.
 
 🔗 **Live Demo:** https://minamagdi1230.github.io/Protofile/
 
-## 📸 Preview
-![Portfolio Screenshot](./screenshot.png)
+## Features
 
-## ✨ Features
-- تصميم Responsive على الموبايل والتابلت والديسكتوب
-- قسم About Me
-- قسم Skills
-- قسم Projects مع روابط GitHub و Live Demo
-- فورم أو روابط للتواصل (Contact)
-- (أضف أي ميزة تانية: Dark mode, animations, ...)
+- Fully responsive design for mobile, tablet, and desktop
+- About section introducing who I am
+- Skills section highlighting the technologies I use
+- Projects section with links to source code and live demos
+- Contact section to get in touch with me
 
-## 🛠️ Built With
-- React / HTML / CSS / JavaScript   ← اكتب اللي استخدمته فعلاً
-- (Tailwind / Bootstrap / Framer Motion ... إلخ)
-- GitHub Pages للـ Deployment
+## Built With
 
-## 🚀 Getting Started
+- HTML5
+- CSS3
+- JavaScript
+- framer-motion
+- React.js
+- GitHub Pages (deployment)
+
+## Getting Started
 
 ```bash
 git clone https://github.com/minamagdi1230/Protofile.git
 cd Protofile
-npm install
-npm start
 ```
 
-## 📁 Project Structure
+Then open `index.html` in your browser.
+
+## Contact
+
+- GitHub: https://github.com/minamagdi1230
+- LinkedIn: your-linkedin-url
+- Email: your-email@example.com
